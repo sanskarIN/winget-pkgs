@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: Sanskar.RepoDNA
+PackageVersion: 1.6.1
+InstallerType: msi
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/sanskarIN/RepoDNA/releases/download/v1.6.1/RepoDNA_1.6.1_x64_en-US.msi
+    InstallerSha256: 2811B526BDAB77D430BC13DE0DE273949C56AB9DE0D32D508D074E49693A7E3C
+  - Architecture: arm64
+    InstallerUrl: https://github.com/sanskarIN/RepoDNA/releases/download/v1.6.1/RepoDNA_1.6.1_arm64_en-US.msi
+    InstallerSha256: BAE04A5E0939BC2C5255E45A0CCB31C934BACBB7812D763E2CFDD19C67DA6486
+ManifestType: installer
+ManifestVersion: 1.12.0
